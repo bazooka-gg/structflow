@@ -14,6 +14,7 @@ Built for developers creating Playwright scrapers, n8n/Make automation workflows
 ## Installation
 
 ```bash
-git clone [https://github.com/bazooka-gg/structflow.git]
+git clone https://github.com/bazooka-gg/structflow.git
 cd structflow
 pip install -e .
+```
